@@ -6,7 +6,7 @@ Within this section you will be able to look through a rundown of each module (w
 
                                                What Is Frogger? 
 
-Frogger is a classic arcade game where the player controls a frog trying to cross across 'dangerous' lanes of traffic to reach safe 'home' slots at the top of the screen. Some of the main core gamplay concepts are as follows: 
+Frogger is a classic arcade game where the player controls a frog trying to cross across 'dangerous' lanes of traffic to reach safe 'home' slots at the top of the screen. Some of the main core gameplay concepts are as follows: 
 
 1. Grid Based Movement
      Frogger moves one tile at a time (up, down, left, right). 
@@ -17,13 +17,20 @@ Frogger is a classic arcade game where the player controls a frog trying to cros
 4. Score System
       Having Frogger move forward make it gain points; reaching a home slot gives it a bonus and/or bring a fly gives extra points as well. 
 5. End Conditions
-      The level ends once Frogger has made it to the top of the screen safetly or when it has lost all its lives.
+      The level ends once Frogger has made it to the top of the screen safety or when it has lost all its lives.
 
 
 
                           Frogger Application in FPGA DE1-SoC Board: Crossy Road 
 
-For our final project, we have implemented a version of Frogger in the form of Crossy Road. This was done by considering a couple of things, specifically, the Finite State Machine used for this project. 
+For our final project, we have implemented a version of Frogger in the form of Crossy Road. Using the objectives checklist from what a frogger game has (found above), we implemented the following: 
+1. Grid Mapping & Grid Based Movement: moving sprites across the screen based on grid made
+2. Player Objective: getting to top of the screen
+3. Obstacles Generation: creating obstacles for the sprites to avoid as moving to top of screen
+4. Collision Detection: blocking off moving & non-moving obstacles & decreasing heart count 
+ 
+
+
 
 ...
 ...
@@ -60,7 +67,7 @@ This is the easiest way to visualize the game logic that is being implemented wi
 
 ![Image](https://github.com/user-attachments/assets/f4f21ea7-7768-421a-adef-542a9b908b41)
 
-Figure 2. Full Logic Imeplementation with Grid Blocks 
+Figure 2. Full Logic Implementation with Grid Blocks 
                   
 
 However, once you are at a good point in your project where all you have left to worry about is the display images themselves, you can address game display with Intel FPGA IP Cores, the one we did in this project. 
