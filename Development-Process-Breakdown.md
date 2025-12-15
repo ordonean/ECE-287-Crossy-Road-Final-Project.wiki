@@ -4,7 +4,7 @@ Within this section you will be able to look through a rundown of each module (w
 
 
 
-                                                              What Is Frogger? 
+                                                        What Is Frogger? 
 
 Frogger is a classic arcade game where the player controls a frog trying to cross across 'dangerous' lanes of traffic to reach safe 'home' slots at the top of the screen. Some of the main core gameplay concepts are as follows: 
 
@@ -21,7 +21,7 @@ Frogger is a classic arcade game where the player controls a frog trying to cros
 
 
 
-                                                Frogger Application in FPGA DE1-SoC Board: Crossy Road 
+                                      Frogger Application in FPGA DE1-SoC Board: Crossy Road 
 
 For our final project, we have implemented a version of Frogger in the form of Crossy Road. Using the objectives checklist from what a frogger game has (found above), we implemented the following: 
 1. Grid Mapping & Grid Based Movement: moving sprites across the screen based on grid made
@@ -41,21 +41,21 @@ This is depicted visually in Figure 1, the FSM diagram of our simple FSM states 
 
 
 
-                                                        Grid Mapping & Grid Based Movement 
+                                                   Grid Mapping & Grid Based Movement 
 
 this is based in crossy_road.v top module logic 
 
 
 
-                                                       Obstacle Generation (Still & Moving) 
+                                                Obstacle Generation (Still & Moving) 
  WRITING NOTE - INCLUDE LSFR IN MOVING OBSTACLES HERE 
 
-                                                        Collision Detection & Live Counts 
+                                                 Collision Detection & Live Counts 
 collision detection is also found withing top module crossy_road.v and live counts also here... p1/p2 _alive is condition set in vga_driver_memory.v to 
 
 
 
-                                               Display Logic & Instantiating a ROM IP Core via IP Catalog 
+                                          Display Logic & Instantiating a ROM IP Core via IP Catalog 
 
 When dealing with the Display Logic, there were two different ways this was addressed by our team:
 
