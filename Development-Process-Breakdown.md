@@ -142,4 +142,8 @@ Figure 9. ROM Instantiation Logic Changes for Multiblock Object
 
 
 9. Apply ROM Instantiation Logic to Game Display Always Block 
-Now that the logic has been created surrounding the object's pixels, it is time to incorporate these changes within the game display always block. 
+Now that the logic has been created surrounding the object's pixels, it is time to incorporate these changes within the game display always block. Based on your previously established logic, not a lot changes except for what you assign vga_color to be. 
+* REMEMBER: placement matters!! So if you are testing Sprite 2 before Sprite 1, place Sprite 2 as the initial if statement and sprite 1 as the secondary. 
+<img width="1086" height="418" alt="Screenshot 2025-12-15 155959" src="https://github.com/user-attachments/assets/35e52953-1976-4b0b-8378-eb214e1993be" />
+
+Figure 10. New ROM game display always block 
