@@ -44,11 +44,15 @@ This is depicted visually in Figure 1, the FSM diagram of our simple FSM states 
 
 
 
+                        Grid Mapping & Grid Based Movement 
 
 
 
 
+                        Obstacle Generation (Still & Moving) 
+ WRITING NOTE - INCLUDE LSFR IN MOVING OBSTACLES HERE 
 
+                       Collision Detection & Live Counts 
 
 
 
