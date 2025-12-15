@@ -112,3 +112,11 @@ Note: Create your instantiation as you have done for any other file up to this p
 
 Figure 7. inputs / outputs in .vhd file
 
+Note: The following is a breakdown of what all the inputs / outputs mean... 
+* 'address' = the address is the one you feed it based on the position of your sprite/object; specifically, where they are on the display screen. 
+* 'clock' = connect the clock to whatever clock you are using to manage the pixel displays on your screen. In this case, ours is named "vga_pix_clk", a 25MHz clock derived from the original CLOCK_50 (50 MHz clock) used throughout the project. 
+* 'data' = functionally inactive; since ROM doesn't write data, this input down not affect the behavior, rather tied low for ROM read-only operations. 
+* q' = this is your visual output. It is connected to the image itself you are trying to upload in, which will then be assigned to your given color output variable throughout your game display always block (in our case, vga_color = [designated image output variable]; 
+* 'wren' = permanently set to 0, disabled to enforce read-only operation. 
+
+8. Create ROM Logic 
