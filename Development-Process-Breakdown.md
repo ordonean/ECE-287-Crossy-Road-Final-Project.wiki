@@ -120,3 +120,8 @@ Note: The following is a breakdown of what all the inputs / outputs mean...
 * 'wren' = permanently set to 0, disabled to enforce read-only operation. 
 
 8. Create ROM Instantiation Logic 
+
+Note: Figure 8 is the logic within vga_driver_memory.v for sprite 2 after the ROM instantiation has been set. 
+<img width="2070" height="605" alt="Screenshot 2025-12-15 152215" src="https://github.com/user-attachments/assets/86aca1bb-60f3-481b-9fc7-4c26e61ce33e" />
+
+Figure 8. Sprite 2 ROM Instantiation Logic 
