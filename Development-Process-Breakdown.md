@@ -122,7 +122,8 @@ Note: The following is a breakdown of what all the inputs / outputs mean...
 8. Create ROM Instantiation Logic 
 
 Note: Figure 8 is the logic within vga_driver_memory.v for sprite 2 after the ROM instantiation has been set. 
-<img width="2070" height="605" alt="Screenshot 2025-12-15 152215" src="https://github.com/user-attachments/assets/86aca1bb-60f3-481b-9fc7-4c26e61ce33e" />
+<img width="1989" height="628" alt="Screenshot 2025-12-15 153339" src="https://github.com/user-attachments/assets/e24c23da-9c1b-4ad4-a415-c290e5183fe9" />
+
 
 Figure 8. Sprite 2 ROM Instantiation Logic 
 
