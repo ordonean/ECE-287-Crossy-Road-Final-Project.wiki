@@ -119,4 +119,4 @@ Note: The following is a breakdown of what all the inputs / outputs mean...
 * q' = this is your visual output. It is connected to the image itself you are trying to upload in, which will then be assigned to your given color output variable throughout your game display always block (in our case, vga_color = [designated image output variable]; 
 * 'wren' = permanently set to 0, disabled to enforce read-only operation. 
 
-8. Create ROM Logic 
+8. Create ROM Instantiation Logic 
