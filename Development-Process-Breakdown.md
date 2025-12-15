@@ -29,17 +29,12 @@ For our final project, we have implemented a version of Frogger in the form of C
 3. Obstacles Generation: creating obstacles for the sprites to avoid as moving to top of screen
 4. Collision Detection: blocking off moving & non-moving obstacles & decreasing heart count 
  
+In all, the implementation of all these traits are found intertwined within the overall Finite State Machine (FSM) that our crossy road game follows. Figure 1 is a drawn out version of our State Diagram. However, as a breakdown, here is what each main state does (excluding error): 
+* START state is 1st state of game after the master reset is introduced (if SW[0] == 1). This brings up a green screen that one can include words of their choice if wanted. 
+* PLAY state is the 2nd state of the game, that is introduced once the user turns on SW[1]. Within this state, all game logic is executed. Depending what version of the game is being played (either PS2 Keyboard or FPGA KEY version), one is able to either select which player will move depending on designated selection (i.e. in Keyboard version Sprite 1 is moved with WASD & Sprite 2 with arrows; in FPGA KEY version Sprite 1 is moved with the KEYs when SW[2] == 1; Sprite 2 is moved with the KEYs when SW[3] == 1). 
+* END state is executed when both sprites have made it to the top of the screen... if(player_y == 0 && player_2y == 0). 
 
-
-
-...
-...
-
-...
-...
-
-
-Here is our FSM diagram of our simple FSM states in the game:
+This is depicted visually in Figure 1, the FSM diagram of our simple FSM states in the game:
 
 ![IMG_0096](https://github.com/user-attachments/assets/c24566a9-0672-45b6-94a8-e3f80fc35201)
                                Figure 1. FSM Diagram
