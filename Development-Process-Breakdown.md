@@ -106,7 +106,7 @@ Figure 6. Last page to follow on tutorial
 
 7. Create ROM instantiation & logic
             
-       Note: Create your instantiation as you have done for any other file up to this point. However, to know what inputs/outputs you have, refer to your .vhd file created in your main project folder as a result to following the tutorial in step 6. Open file and scroll down to the "ENTITY [name of file] IS" portion of the text to see what must be instantiated. 
+Note: Create your instantiation as you have done for any other file up to this point. However, to know what inputs/outputs you have, refer to your .vhd file created in your main project folder as a result to following the tutorial in step 6. Open file and scroll down to the "ENTITY [name of file] IS" portion of the text to see what must be instantiated. 
 
 <img width="815" height="361" alt="Screenshot 2025-12-15 145903" src="https://github.com/user-attachments/assets/cffccf8d-03fd-4142-b773-6c86764ccf75" />
 Figure 7. inputs / outputs in .vhd file
