@@ -140,3 +140,6 @@ Note: While this logic remains extremely similar to all objects present in the d
 
 Figure 9. ROM Instantiation Logic Changes for Multiblock Object
 
+
+9. Apply ROM Instantiation Logic to Game Display Always Block 
+Now that the logic has been created surrounding the object's pixels, it is time to incorporate these changes within the game display always block. 
