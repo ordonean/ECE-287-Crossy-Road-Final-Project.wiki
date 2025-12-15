@@ -8,3 +8,4 @@ VGA timing structure and base skeleton were adapted from course materials provid
 References used for the ROM IP Core Instantiations were the following: 
 * Quartus ROM Creation Tutorial: https://mil.ufl.edu/3701/docs/quartus/rom_creation.pdf
 * For Troubleshooting: https://claude.ai/new
+* Acknowledgement goes to Nat Wagner for bringing up delayed clock reading logic
