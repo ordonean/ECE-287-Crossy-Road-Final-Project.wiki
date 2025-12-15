@@ -93,7 +93,7 @@ Figure 4. Prompting Claude by Anthropic to create a mif converter
 
 Figure 5. Selecting parameters within mif file converter 
 
-5. Upload all .mif files to a common repository within pre-established project folder.
+5. Upload all .mif files to a common repository within pre-established project folder
      Ex: ECE287 -> final project -> crossy_road (top module folder) -> .mif files (mif files reside here!!)
      Note: As a housekeeping item before advancing, ensure your mif files do not have foregin signage such as parenthesis. Quartus does not register this as known so whenever you compile it will shoot a warning.
        Ex: if your mif file = "sprite1(1).mif", change mif file name to "sprite1.mif".
@@ -105,5 +105,9 @@ Figure 5. Selecting parameters within mif file converter
 Figure 6. Last page to follow on tutorial 
 
 7. Create ROM instantiation & logic
+            
+       Note: Create your instantiation as you have done for any other file up to this point. However, to know what inputs/outputs you have, refer to your .vhd file created in your main project folder as a result to following the tutorial in step 6. Open file and scroll down to the "ENTITY [name of file] IS" portion of the text to see what must be instantiated. 
 
+<img width="815" height="361" alt="Screenshot 2025-12-15 145903" src="https://github.com/user-attachments/assets/cffccf8d-03fd-4142-b773-6c86764ccf75" />
+Figure 7. inputs / outputs in .vhd file
 
