@@ -53,6 +53,7 @@ With this in mind, we are working within the active pixel area, which is the 480
 Figure #. Active Pixel Display Area Turned into Grid 
 
 
+This allows for us to be able to create 2D arrays when creating obstacles that move across a singular y axis (i.e. train & cars). 
 
                                                 Obstacle Generation (Still & Moving) 
  WRITING NOTE - INCLUDE LSFR IN MOVING OBSTACLES HERE 
