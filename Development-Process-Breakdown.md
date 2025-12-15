@@ -128,5 +128,10 @@ Note: Figure 8 is the logic within vga_driver_memory.v for sprite 2 after the RO
 Figure 8. Sprite 2 ROM Instantiation Logic 
 
 Note: Important lines to mention/ make a note of...
-* Line 256... is the declaration of your assigned 'q' from your ROM instantiation. It is 24 bits because you are then assigning it to the 24-bit vga_color output, 24'hrrggbb. 
-* Line 257/258... 'xPixel_Internal' and 'yPixel_internal' are declared earlier in module, as this module's version of the 'xPixel' and 'yPixel' found in vga_driver.v, refer to the vga_driver instantiation for further details. 
+* Line 254... is the declaration of your assigned 'q' from your ROM instantiation. It is 24 bits because you are then assigning it to the 24-bit vga_color output, 24'hrrggbb. 
+* Line 255/256... 'xPixel_Internal' and 'yPixel_internal' are declared earlier in module, as this module's version of the 'xPixel' and 'yPixel' found in vga_driver.v, refer to the vga_driver instantiation for further details. 
+* Line 266... transparency check is subject to change / dependent on .png /.mif's image background. Typically, it is '000000' which is why we have the given logic, but if it is a different color, either change the color code within the mif file to match transparency check or vice versa. 
+* Line 270... this is a sequential always block that accounts for the time delay that happens when checking to see the placement of sprite's pixels and reading the ROM. Since the ROM reading takes 1 clock cycle, the delayed variable stores the within_sprite2 signal and aligns it to the 'pixel presence' information within the actual color data that emerges from the ROM one cycle later. 
+       * Acknowledgement goes to Nat Wagner for bringing up this logic discrepancy 
+
+Note: While this logic remains extremely similar to all objects present in the display (i.e. sprites, still obstacles, moving obstacles, etc.), the logic changes slightly when accounting for larger that 1 grid block (40 x 40 px) images. 
