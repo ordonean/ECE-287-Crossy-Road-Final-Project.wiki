@@ -44,7 +44,11 @@ This is depicted visually in Figure 1, the FSM diagram of our simple FSM states 
                                                    Grid Mapping & Grid Based Movement 
 
 this is based in crossy_road.v top module logic 
+To make the overall layout of the game much more efficient, the total display screen that was depicted by the original vga_driver.v provided by Dr. Jamieson. Within the vga_driver.v module, the Horizontal & Vertical timings declare the total width to be 800 pixels and total height to be 525 pixels. However, from this same vga_driver.v module one can also note the VA_END & HA_END, which depict the active screen display pixels. The remaining amount of pixels not within these HA/VA_END bounds is part of the Horizontal & Vertical Syncs (HSYNC & VSYNC), that triggers the timing intervals known as front & back porch. 
+* Acknowledgements go to Dr. Jamieson's vga_driver.v moudle
+* Acknowledgements go to 
 
+![IMG_0097](https://github.com/user-attachments/assets/1e89bc48-122f-41e9-9a43-4444586f65f7)
 
 
                                                 Obstacle Generation (Still & Moving) 
