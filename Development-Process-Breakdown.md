@@ -135,3 +135,8 @@ Note: Important lines to mention/ make a note of...
        * Acknowledgement goes to Nat Wagner for bringing up this logic discrepancy 
 
 Note: While this logic remains extremely similar to all objects present in the display (i.e. sprites, still obstacles, moving obstacles, etc.), the logic changes slightly when accounting for larger that 1 grid block (40 x 40 px) images. 
+
+<img width="1433" height="801" alt="Screenshot 2025-12-15 155324" src="https://github.com/user-attachments/assets/37ebf27f-22b0-4e97-b6f9-19f04d6fce6f" />
+
+Figure 9. ROM Instantiation Logic Changes for Multiblock Object
+
