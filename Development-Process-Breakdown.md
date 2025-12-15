@@ -125,3 +125,7 @@ Note: Figure 8 is the logic within vga_driver_memory.v for sprite 2 after the RO
 <img width="2070" height="605" alt="Screenshot 2025-12-15 152215" src="https://github.com/user-attachments/assets/86aca1bb-60f3-481b-9fc7-4c26e61ce33e" />
 
 Figure 8. Sprite 2 ROM Instantiation Logic 
+
+Note: Important lines to mention/ make a note of...
+* Line 256... is the declaration of your assigned 'q' from your ROM instantiation. It is 24 bits because you are then assigning it to the 24-bit vga_color output, 24'hrrggbb. 
+* Line 257/258... 'xPixel_Internal' and 'yPixel_internal' are declared earlier in module, as this module's version of the 'xPixel' and 'yPixel' found in vga_driver.v, refer to the vga_driver instantiation for further details. 
