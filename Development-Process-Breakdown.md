@@ -147,3 +147,8 @@ Now that the logic has been created surrounding the object's pixels, it is time 
 <img width="1086" height="418" alt="Screenshot 2025-12-15 155959" src="https://github.com/user-attachments/assets/35e52953-1976-4b0b-8378-eb214e1993be" />
 
 Figure 10. New ROM game display always block 
+
+You have now successfully used IP Core / ROM Instantiations for game display!! 
+![20251210_002914](https://github.com/user-attachments/assets/2dce166c-1f04-4297-a63c-6184e1f0b2ec)
+
+Figure 11. Successful Sprite 2 visual display after following steps 
