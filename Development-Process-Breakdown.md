@@ -4,7 +4,7 @@ Within this section you will be able to look through a rundown of each module (w
 
 
 
-                                                        What Is Frogger? 
+## What Is Frogger? 
 
 Frogger is a classic arcade game where the player controls a frog trying to cross across 'dangerous' lanes of traffic to reach safe 'home' slots at the top of the screen. Some of the main core gameplay concepts are as follows: 
 
@@ -39,7 +39,7 @@ This is depicted visually in Figure 1, the FSM diagram of our simple FSM states 
 ![IMG_0096](https://github.com/user-attachments/assets/c24566a9-0672-45b6-94a8-e3f80fc35201)
                                Figure 1. FSM Diagram
 
-
+### Technical Specifications of FPGA DE1-SoC Crossy Road  
 
                                                    Grid Mapping & Grid Based Movement 
 
