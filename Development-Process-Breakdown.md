@@ -1,4 +1,4 @@
-# ECE-287-Crossy-Road-Final-Project
+                                                ECE-287-Crossy-Road-Final-Project
 Welcome to a breakdown on a Crossy Road Final Project ECE 287: Digital Systems Design at Miami University in Oxford, OH. 
 
 Within this section you will be able to look through a rundown of each module (which can also be found in the src folder code). 
@@ -7,7 +7,7 @@ Note: All display files can be found underneath 'Visual Images' folder instead o
 
 
 
-## What Is Frogger? 
+                                                          What Is Frogger? 
 
 Frogger is a classic arcade game where the player controls a frog trying to cross across 'dangerous' lanes of traffic to reach safe 'home' slots at the top of the screen. Some of the main core gameplay concepts are as follows: 
 
@@ -42,9 +42,11 @@ This is depicted visually in Figure 1, the FSM diagram of our simple FSM states 
 ![IMG_0096](https://github.com/user-attachments/assets/c24566a9-0672-45b6-94a8-e3f80fc35201)
                                Figure 1. FSM Diagram
 
-### Technical Specifications of FPGA DE1-SoC Crossy Road  
+                                           Technical Specifications of FPGA DE1-SoC Crossy Road 
 
-                                                   Grid Mapping & Grid Based Movement 
+The following subsections are detailed descriptions of the applied components to our version of the frogger game. With in depth instructions and main points to note, the following covers all main features. 
+
+# Grid Mapping & Grid Based Movement 
 
 Within the vga_driver.v module provided by Dr. Jamieson, the Horizontal & Vertical timings declare the total width to be 800 pixels and total height to be 525 pixels. However, from this same vga_driver.v module one can also note the VA_END & HA_END, which depict the active screen display pixels. The remaining amount of pixels not within these HA/VA_END bounds is part of the Horizontal & Vertical Syncs (HSYNC & VSYNC), that triggers the timing intervals known as front & back porch. 
 * Acknowledgements go to Dr. Jamieson's vga_driver.v module
@@ -80,7 +82,7 @@ Note: Logic not shown in Figures # & Figure # - collision logic, next movement, 
 
 
 
-                                                Obstacle Generation (Still & Moving) 
+## Obstacle Generation (Still & Moving) 
 Still Obstacles: 
 
 For still obstacles such as streets, trees, railroad crossing end posts / gates, an individual submodule was created to be instantiated into the top module (crossy_road.v). This said module provides fixed obstacle locations across the parameterized grid and sends a 1-bit signal to notify that there is an obstacle present in said grid square. 
@@ -107,12 +109,12 @@ enter explanation here
 
 
 
-                                                 Collision Detection & Live Counts 
+### Collision Detection & Live Counts 
 collision detection is also found withing top module crossy_road.v and live counts also here... p1/p2 _alive is condition set in vga_driver_memory.v to 
 
 
 
-                                          Display Logic & Instantiating a ROM IP Core via IP Catalog 
+#### Display Logic & Instantiating a ROM IP Core via IP Catalog 
 
 When dealing with the Display Logic, there were two different ways this was addressed by our team:
 
