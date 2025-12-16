@@ -3,6 +3,8 @@ Welcome to a breakdown on a Crossy Road Final Project ECE 287: Digital Systems D
 
 Within this section you will be able to look through a rundown of each module (which can also be found in the src folder code). 
 
+Note: All display files can be found underneath 'Visual Images' folder instead of the 'src' folder. 
+
 
 
 ## What Is Frogger? 
