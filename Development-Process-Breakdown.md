@@ -1,5 +1,6 @@
 # ECE-287-Crossy-Road-Final-Project
 Welcome to a breakdown on a Crossy Road Final Project ECE 287: Digital Systems Design at Miami University in Oxford, OH. 
+
 Within this section you will be able to look through a rundown of each module (which can also be found in the src folder code). 
 
 
