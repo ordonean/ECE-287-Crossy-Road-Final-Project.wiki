@@ -84,7 +84,16 @@ Note: Logic not shown in Figures # & Figure # - collision logic, next movement, 
 
 
                                                 Obstacle Generation (Still & Moving) 
- WRITING NOTE - INCLUDE LSFR IN MOVING OBSTACLES HERE 
+Still Obstacles: 
+For still obstacles such as streets, trees, railroad crossing end posts / gates, an individual submodule was created to be instantiated into the top module (crossy_road.v). This said module provides fixed obstacle locations across the parameterized grid and sends a 1-bit signal to notify that there is an obstacle present in said grid square. 
+
+With the set parameters GRID_WIDTH and GRID_HEIGHT, line 21 creates this matrix format that references items in the [x][y] format. Following this, the approach we took was to hardcode each individual obstacled
+
+
+<img width="1453" height="1247" alt="Screenshot 2025-12-15 194405" src="https://github.com/user-attachments/assets/ddd7fe0c-958b-4860-a83b-f9135ca01cc4" />
+Figure #. Still Obstacle Matrix Blocked
+
+
 
                                                  Collision Detection & Live Counts 
 collision detection is also found withing top module crossy_road.v and live counts also here... p1/p2 _alive is condition set in vga_driver_memory.v to 
