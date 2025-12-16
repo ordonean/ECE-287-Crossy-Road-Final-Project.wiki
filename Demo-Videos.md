@@ -22,6 +22,14 @@ Game Features Displayed:
 
 
                                                    Demo showing FSM State Screens: 
-This video shows the start, place, and end screens as shown in our FSM State Diagram. 
+This video shows the start, play, and end screens as shown in our FSM State Diagram. 
 
 [ECE 287 - Crossy Road Final Project Demo 3](https://youtube.com/shorts/RtLuJFXsdRY?si=MzXAxgWEql6JxP83)
+
+Game Features Displayed: 
+* ROM Instantiation Visuals 
+* FPGA KEYs Movement Logic 
+* Collision Detection / Heart Count 
+* Bonus Heart Count Update Logic 
+* Start Screen / Start State: depicted by initial green screen
+* Win Screen / End State: depicted by ending purple screen
