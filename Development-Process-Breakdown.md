@@ -51,17 +51,10 @@ With this in mind, we are working within the active pixel area, which is the 480
 
 This is made possible with the following logic within the vga_driver_memory.v module: 
 
-    // compute grid coordinates only in visible area
-    always @(*) begin
-        if (active_pixels == 1'b1) begin 
-            grid_x = xPixel_internal / TILE;  // 16 columns 
-            grid_y = yPixel_internal / TILE;  // 12 rows 
-        end
-        else begin
-            grid_x = 4'd0;
-            grid_y = 4'd0; 
-        end
-    end
+<img width="573" height="324" alt="Screenshot 2025-12-15 201818" src="https://github.com/user-attachments/assets/4ea4e8a4-ef39-43b2-87b3-8f6c762a4d38" />
+
+Figure #. 
+
 
 ![IMG_0097](https://github.com/user-attachments/assets/1e89bc48-122f-41e9-9a43-4444586f65f7)
 Figure #. Active Pixel Display Area Turned into Grid 
@@ -72,6 +65,7 @@ This allows for us to be able to create 2D arrays when creating obstacles that m
 Due to the grid layout, we are able to designate the '-1' or '+1' logic at each up/down/left/right movement, signifying its 1 grid block progression. 
 
 <img width="1067" height="1074" alt="Screenshot 2025-12-15 190218" src="https://github.com/user-attachments/assets/38f3c7cd-ebb1-4512-a64e-748e52e6c855" />
+
 
 Figure #. PS2 Keyboard Sprite Movement Logic 
 
@@ -85,19 +79,16 @@ Note: Logic not shown in Figures # & Figure # - collision logic, next movement, 
 
                                                 Obstacle Generation (Still & Moving) 
 Still Obstacles: 
+
 For still obstacles such as streets, trees, railroad crossing end posts / gates, an individual submodule was created to be instantiated into the top module (crossy_road.v). This said module provides fixed obstacle locations across the parameterized grid and sends a 1-bit signal to notify that there is an obstacle present in said grid square. 
 
 With the set parameters GRID_WIDTH and GRID_HEIGHT, line 21 creates this matrix format that references items in the [x][y] format. Following this, the approach we took was to hardcode each individual obstacle grid block. To do so, we needed to first initialize all grid blocks in a sequential always block under if(rst == 1'b0), obstacles_grid[x][y] <= 0; else begin obstacles_grid[x][y] <= 1'b1; 
 
 This, with the previous stated combinational always block on lines 24 - 30: 
 
-always @ (*)
-begin 
-	if(obstacles_grid[blocked_x][blocked_y] == 1'b1)	
-		is_obstacles = 1'b1; 
-	else 
-		is_obstacles = 1'b0;
-end 
+<img width="622" height="289" alt="Screenshot 2025-12-15 201858" src="https://github.com/user-attachments/assets/52da1228-ba04-4134-b0b0-9aee7f86cd15" />
+
+Figure #. 
 
 create the 1-bit signal that signifies there is a obstacle in said grid square. 
 
