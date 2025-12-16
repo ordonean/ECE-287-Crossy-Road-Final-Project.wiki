@@ -87,11 +87,29 @@ Note: Logic not shown in Figures # & Figure # - collision logic, next movement, 
 Still Obstacles: 
 For still obstacles such as streets, trees, railroad crossing end posts / gates, an individual submodule was created to be instantiated into the top module (crossy_road.v). This said module provides fixed obstacle locations across the parameterized grid and sends a 1-bit signal to notify that there is an obstacle present in said grid square. 
 
-With the set parameters GRID_WIDTH and GRID_HEIGHT, line 21 creates this matrix format that references items in the [x][y] format. Following this, the approach we took was to hardcode each individual obstacled
+With the set parameters GRID_WIDTH and GRID_HEIGHT, line 21 creates this matrix format that references items in the [x][y] format. Following this, the approach we took was to hardcode each individual obstacle grid block. To do so, we needed to first initialize all grid blocks in a sequential always block under if(rst == 1'b0), obstacles_grid[x][y] <= 0; else begin obstacles_grid[x][y] <= 1'b1; 
 
+This, with the previous stated combinational always block on lines 24 - 30: 
+
+always @ (*)
+begin 
+	if(obstacles_grid[blocked_x][blocked_y] == 1'b1)	
+		is_obstacles = 1'b1; 
+	else 
+		is_obstacles = 1'b0;
+end 
+
+create the 1-bit signal that signifies there is a obstacle in said grid square. 
+
+
+Note: If you don't want to do the hardcoded and each (192) grid block initialization, you can do a for loop instead. 
 
 <img width="1453" height="1247" alt="Screenshot 2025-12-15 194405" src="https://github.com/user-attachments/assets/ddd7fe0c-958b-4860-a83b-f9135ca01cc4" />
 Figure #. Still Obstacle Matrix Blocked
+
+
+Moving Obstacles: 
+enter explanation here 
 
 
 
