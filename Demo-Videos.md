@@ -3,6 +3,12 @@ Latest version of our crossy road game.
 
 [ECE 287 - Crossy Road Final Project Demo 1](https://youtu.be/ziMvYfRYALk?si=aUcLKnewNh2MFa3u)
 
+Game Features Displayed: 
+* ROM Instantiation Visuals 
+* Movement Logic 
+* Collision Detection 
+* Heart Count 
+
                                                        Demo using KEYs: 
 This video shows movement using the KEYs on the DE1-SoC board and bonus heart visual + logic. 
 
