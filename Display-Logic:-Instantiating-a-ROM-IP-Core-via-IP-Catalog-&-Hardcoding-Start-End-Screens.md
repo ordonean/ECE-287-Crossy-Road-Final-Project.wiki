@@ -120,6 +120,12 @@ From there, we decided in giving each letter block the measurements of (35 x 40)
 
 For the y range of each block letter, the initial y was y = 39, meaning the letter height would start exactly one grid block from the top edge of the screen. We kept this number consistent across the rest of rows 1, 2, and 3, but changing the spacing for the final 3 rows (this was done for aesthetic purposes). 
 
+After these general placements were determined the next steps were taken: 
+
+* Mapping out how each letter would be displayed within its block, with measured internal ranges
+* Using the xPixel_internal and yPixel_internal variables to display each letter's inner ranges
+
+
 
 
 
