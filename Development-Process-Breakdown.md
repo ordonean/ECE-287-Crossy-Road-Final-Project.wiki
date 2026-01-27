@@ -58,11 +58,10 @@ This is made possible with the following logic within the vga_driver_memory.v mo
 
 <img width="573" height="324" alt="Screenshot 2025-12-15 201818" src="https://github.com/user-attachments/assets/4ea4e8a4-ef39-43b2-87b3-8f6c762a4d38" />
 
-Figure #. 
 
 
 ![IMG_0097](https://github.com/user-attachments/assets/1e89bc48-122f-41e9-9a43-4444586f65f7)
-Figure #. Active Pixel Display Area Turned into Grid 
+Figure 2. Active Pixel Display Area Turned into Grid 
 
 
 This allows for us to be able to create 2D arrays when creating obstacles that move across a singular y axis (i.e. train & cars). With this layout now in place, we can create the movement for the sprites across the board within the top module (crossy_road.v). The following images are lines 500 - 532: PS2 Keyboard movement and lines 540 - 564: KEYs movement. With the logic surrounding it, the sprites are able to move in intervals of one (1) coordinate at a time: one 'step' in the x or y direction as long as they within bounds (less than x = 15 & y = 11) and not yet at intended area (y = 0). 
@@ -72,13 +71,13 @@ Due to the grid layout, we are able to designate the '-1' or '+1' logic at each 
 <img width="1067" height="1074" alt="Screenshot 2025-12-15 190218" src="https://github.com/user-attachments/assets/38f3c7cd-ebb1-4512-a64e-748e52e6c855" />
 
 
-Figure #. PS2 Keyboard Sprite Movement Logic 
+Figure 3. PS2 Keyboard Sprite Movement Logic 
 
 <img width="852" height="820" alt="Screenshot 2025-12-15 190230" src="https://github.com/user-attachments/assets/4fb080ea-c40b-4772-b671-b7e47ceb6c19" />
  
-Figure #. FPGA KEYs Sprite Movement Logic
+Figure 4. FPGA KEYs Sprite Movement Logic
 
-Note: Logic not shown in Figures # & Figure # - collision logic, next movement, movement clock divider, moving obstacle logic (will be discussed below). 
+Note: Logic not shown in Figures 3 & Figure 4 - collision logic, next movement, movement clock divider, moving obstacle logic (will be discussed below). 
 
 
 
@@ -93,7 +92,7 @@ This, with the previous stated combinational always block on lines 24 - 30:
 
 <img width="622" height="289" alt="Screenshot 2025-12-15 201858" src="https://github.com/user-attachments/assets/52da1228-ba04-4134-b0b0-9aee7f86cd15" />
 
-Figure #. 
+Figure 5. 
 
 create the 1-bit signal that signifies there is a obstacle in said grid square. 
 
@@ -101,7 +100,7 @@ create the 1-bit signal that signifies there is a obstacle in said grid square.
 Note: If you don't want to do the hardcoded and each (192) grid block initialization, you can do a for loop instead. 
 
 <img width="1453" height="1247" alt="Screenshot 2025-12-15 194405" src="https://github.com/user-attachments/assets/ddd7fe0c-958b-4860-a83b-f9135ca01cc4" />
-Figure #. Still Obstacle Matrix Blocked
+Figure 6. Still Obstacle Matrix Blocked
 
 
 Moving Obstacles: 
