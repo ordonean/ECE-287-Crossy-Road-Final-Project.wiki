@@ -103,7 +103,22 @@ Figure 12. End Screen State "You Have Successfully? Finished the Final Project!"
 
 This version of the end screen was accomplished by measuring out the character spacing of the total phrasing across the total screen measurements, and giving consistent thickness measurements to letters on the screen. 
 
-1. 
+1. set the background color for the state screen within your display always block inside the vga_driver_memory. 
+
+For our project, this looks as shown in Figure 13. 
+
+<img width="1042" height="435" alt="Screenshot 2026-01-27 155231" src="https://github.com/user-attachments/assets/116307bb-dfd3-454a-a9be-78aec301d33a" />
+
+After one has confirmed that the color is shown, you move on to planning out your letter measurements. For example, ours was as such: 
+
+<img width="1883" height="1186" alt="IMG_0099" src="https://github.com/user-attachments/assets/d377cd62-007f-44e1-809d-d03e838722b5" />
+
+With the encasing black square being the same total grid measurements as the grid screen, each individual square is a 40 x 40 pixel grid block. With this information, the words were arranged in a visually pleasing position on the screen and from there, measured out. 
+
+From there, we decided in giving each letter block the measurements of (35 x 40), 35 pixels wide x 40 pixels tall. Based on the screen placement, our initial point was calculated to be x = 119. Since 119 + 35 = 154, and after an estimation of 6 pixel spacing in between each letter, the remaining x ranges of each letter block were determined. 
+
+For the y range of each block letter, the initial y was y = 39, meaning the letter height would start exactly one grid block from the top edge of the screen. We kept this number consistent across the rest of rows 1, 2, and 3, but changing the spacing for the final 3 rows (this was done for aesthetic purposes). 
+
 
 
 
