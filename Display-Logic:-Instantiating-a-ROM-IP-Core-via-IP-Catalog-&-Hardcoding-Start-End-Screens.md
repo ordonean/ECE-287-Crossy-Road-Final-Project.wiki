@@ -23,6 +23,7 @@ STEPS TO FOLLOW: as an example guide on how to do this method, the following wil
 Choose an Image to represent [sprite2] with online search.
 Save as a .png image
 Go to Claude by Anthropic and upload prompt "create a png to mif converter to upload mif files to quartus" (see Figure 3)
+
 Image Figure 3. Prompting Claude by Anthropic to create a mif converter
 Set paratemeters for creating mif file from converter & download
 
@@ -51,10 +52,15 @@ Figure 6. inputs / outputs in .vhd file
 Note: The following is a breakdown of what all the inputs / outputs mean...
 
 'address' = the address is the one you feed it based on the position of your sprite/object; specifically, where they are on the display screen.
+
 'clock' = connect the clock to whatever clock you are using to manage the pixel displays on your screen. In this case, ours is named "vga_pix_clk", a 25MHz clock derived from the original CLOCK_50 (50 MHz clock) used throughout the project.
+
 'data' = functionally inactive; since ROM doesn't write data, this input down not affect the behavior, rather tied low for ROM read-only operations.
-q' = this is your visual output. It is connected to the image itself you are trying to upload in, which will then be assigned to your given color output variable throughout your game display always block (in our case, vga_color = [designated image output variable];
+
+'q' = this is your visual output. It is connected to the image itself you are trying to upload in, which will then be assigned to your given color output variable throughout your game display always block (in our case, vga_color = [designated image output variable];
+
 'wren' = permanently set to 0, disabled to enforce read-only operation.
+
 Create ROM Instantiation Logic
 Note: Figure 7 is the logic within vga_driver_memory.v for sprite 2 after the ROM instantiation has been set. Screenshot 2025-12-15 153339
 
@@ -66,9 +72,13 @@ Figure 7. Sprite 2 ROM Instantiation Logic
 Note: Important lines to mention/ make a note of...
 
 Line 254... is the declaration of your assigned 'q' from your ROM instantiation. It is 24 bits because you are then assigning it to the 24-bit vga_color output, 24'hrrggbb.
+
 Line 255/256... 'xPixel_Internal' and 'yPixel_internal' are declared earlier in module, as this module's version of the 'xPixel' and 'yPixel' found in vga_driver.v, refer to the vga_driver instantiation for further details.
+
 Line 266... transparency check is subject to change / dependent on .png /.mif's image background. Typically, it is '000000' which is why we have the given logic, but if it is a different color, either change the color code within the mif file to match transparency check or vice versa.
+
 Line 270... this is a sequential always block that accounts for the time delay that happens when checking to see the placement of sprite's pixels and reading the ROM. Since the ROM reading takes 1 clock cycle, the delayed variable stores the within_sprite2 signal and aligns it to the 'pixel presence' information within the actual color data that emerges from the ROM one cycle later. * Acknowledgement goes to Nat Wagner for bringing up this logic discrepancy
+
 Note: While this logic remains extremely similar to all objects present in the display (i.e. sprites, still obstacles, moving obstacles, etc.), the logic changes slightly when accounting for larger that 1 grid block (40 x 40 px) images.
 
 <img width="1989" height="628" alt="Screenshot 2025-12-15 153339" src="https://github.com/user-attachments/assets/f96de6ce-85b3-46d1-b633-5f1a25f944a5" />
@@ -77,6 +87,7 @@ Note: While this logic remains extremely similar to all objects present in the d
 Figure 8. ROM Instantiation Logic Changes for Multiblock Object
 
 Apply ROM Instantiation Logic to Game Display Always Block Now that the logic has been created surrounding the object's pixels, it is time to incorporate these changes within the game display always block. Based on your previously established logic, not a lot changes except for what you assign vga_color to be.
+
 REMEMBER: placement matters!! So if you are testing Sprite 2 before Sprite 1, place Sprite 2 as the initial if statement and sprite 1 as the secondary.
 
 <img width="1027" height="446" alt="Screenshot 2026-01-27 150528" src="https://github.com/user-attachments/assets/7b9e6cf7-7298-49f8-a73e-12c4b4d98bf2" />
