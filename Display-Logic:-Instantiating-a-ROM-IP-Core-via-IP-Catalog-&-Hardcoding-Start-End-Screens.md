@@ -121,6 +121,8 @@ For our project, this looks as shown in Figure 12.
 
 <img width="1042" height="435" alt="Screenshot 2026-01-27 155231" src="https://github.com/user-attachments/assets/116307bb-dfd3-454a-a9be-78aec301d33a" />
 
+Figure 12. 
+
 After one has confirmed that the color is shown, you move on to planning out your letter measurements. For example, ours was as such: 
 
 <img width="1883" height="1186" alt="IMG_0099" src="https://github.com/user-attachments/assets/743be365-7e10-49c2-86bc-ea6c78b4bcc1" />
