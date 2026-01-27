@@ -81,7 +81,7 @@ Note: Logic not shown in Figures 3 & Figure 4 - collision logic, next movement, 
 
 
 
-## Obstacle Generation (Still & Moving) 
+# Obstacle Generation (Still & Moving) 
 Still Obstacles: 
 
 For still obstacles such as streets, trees, railroad crossing end posts / gates, an individual submodule was created to be instantiated into the top module (crossy_road.v). This said module provides fixed obstacle locations across the parameterized grid and sends a 1-bit signal to notify that there is an obstacle present in said grid square. 
@@ -108,7 +108,7 @@ enter explanation here
 
 
 
-### Collision Detection & Live Counts 
+# Collision Detection & Live Counts 
 collision detection is also found withing top module crossy_road.v and live counts also here... p1/p2 _alive is condition set in vga_driver_memory.v to 
 
 
