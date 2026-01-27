@@ -146,7 +146,7 @@ In the following example we will use the letter "O".
 
 ![ECE287_measuringO](https://github.com/user-attachments/assets/5a49c391-f34c-4f2a-9e4f-d37e4944e263)
 
-Figure 14. 
+Figure 14. Related Measurements for the letter "O"
 
 In figure 14 above, you can see the coordinate measurements of the letter. It has an equal thickness of 12 pixels for the vertical lines and an equal thickness of 10 pixels for the horizontal bars at the top and bottom edge. 
 
