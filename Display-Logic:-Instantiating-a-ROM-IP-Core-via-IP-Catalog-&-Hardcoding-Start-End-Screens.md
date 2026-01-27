@@ -128,7 +128,7 @@ After one has confirmed that the color is shown, you move on to planning out you
 <img width="1883" height="1186" alt="IMG_0099" src="https://github.com/user-attachments/assets/743be365-7e10-49c2-86bc-ea6c78b4bcc1" />
 
 
-Figure 13. 
+Figure 13. Mapping out Letter Blocks 
 
 With the encasing black square being the same total grid measurements as the grid screen, each individual square is a 40 x 40 pixel grid block. With this information, the words were arranged in a visually pleasing position on the screen and from there, measured out. 
 
