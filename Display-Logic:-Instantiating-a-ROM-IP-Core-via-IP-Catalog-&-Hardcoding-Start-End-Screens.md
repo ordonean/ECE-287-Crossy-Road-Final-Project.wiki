@@ -136,6 +136,8 @@ Given their initial coordinates of y = 39 and x = 160,one is able to add 12 to 1
 
 These ranges are 'tied' together with an or, which at the very end of all letter coordinates being inserted, is then given its respective color. 
 
+Note: Remember if there are more letter after the one you are currently working on, another or sign is placed at the of the letter to proceed with the next letter. This must happen after an additional () is added to the beginning and end of the letter's total coordinates. 
+
 
 
 
