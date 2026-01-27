@@ -111,7 +111,8 @@ For our project, this looks as shown in Figure 13.
 
 After one has confirmed that the color is shown, you move on to planning out your letter measurements. For example, ours was as such: 
 
-<img width="1883" height="1186" alt="IMG_0099" src="https://github.com/user-attachments/assets/d377cd62-007f-44e1-809d-d03e838722b5" />
+<img width="1883" height="1186" alt="IMG_0099" src="https://github.com/user-attachments/assets/743be365-7e10-49c2-86bc-ea6c78b4bcc1" />
+
 
 With the encasing black square being the same total grid measurements as the grid screen, each individual square is a 40 x 40 pixel grid block. With this information, the words were arranged in a visually pleasing position on the screen and from there, measured out. 
 
