@@ -1,14 +1,16 @@
 When dealing with the Display Logic, there were two different ways this was addressed by our team:
 
-Once the full logic was implemented throughout the project, the game display looked like Figure 2, a simple solid color for where said sprite or object logic was currently present in. This is the easiest way to visualize the game logic that is being implemented without adding additional levels of unnecessary concern in the moment. AKA - think of figure 2 as steo 1 for having a proper game display.
+Once the full logic was implemented throughout the project, the game display looked like Figure 2, a simple solid color for where said sprite or object logic was currently present in. This is the easiest way to visualize the game logic that is being implemented without adding additional levels of unnecessary concern in the moment. AKA - think of figure 2 as step 1 for having a proper game display.
 
-Image
+<img width="841" height="706" alt="Screenshot 2026-01-27 150255" src="https://github.com/user-attachments/assets/85781b59-7b6a-429d-a63f-809ae7c2f033" />
+
 
 Figure 2. Full Logic Implementation with Grid Blocks
 
 However, once you are at a good point in your project where all you have left to worry about is the display images themselves, you can address game display with Intel FPGA IP Cores, the one we did in this project. All Display logic happens in the vga_driver_memory.v file within this project, resulting in the final game image (Figure 3).
 
-Image
+<img width="1147" height="916" alt="Screenshot 2026-01-27 150303" src="https://github.com/user-attachments/assets/913e7898-dab5-4146-9bdc-d2a52630487e" />
+
 
 Figure 3. Full Game Display w/ Images
 
@@ -24,14 +26,16 @@ Note: This means knowing how big (bit wise) your color output is. In this projec
 
 Note: You must know your pixel range.... Ex: If Sprite is represented by 1 grid square at a time and each grid = 40 x 40 pixels, select correct choice. Else, change to applicable sizing
 
-Image
+<img width="1120" height="957" alt="Screenshot 2025-12-12 223800" src="https://github.com/user-attachments/assets/7cdc99a2-916d-409b-af70-4d85668e7e80" />
+
 Figure 5. Selecting parameters within mif file converter
 
 Upload all .mif files to a common repository within pre-established project folder Ex: ECE287 -> final project -> crossy_road (top module folder) -> .mif files (mif files reside here!!) Note: As a housekeeping item before advancing, ensure your mif files do not have foregin signage such as parenthesis. Quartus does not register this as known so whenever you compile it will shoot a warning. Ex: if your mif file = "sprite1(1).mif", change mif file name to "sprite1.mif".
 
 ROM cretation using Dr. Eric Schwartz's "Quartus ROM Creation Tutorial" up to page 3 out of 4 Note: Find this tutorial under the tools section fo the github; only follow up until page 3 out of 4, where last action is to "select yes".
 
-Image
+<img width="1007" height="1149" alt="Screenshot 2026-01-27 150459" src="https://github.com/user-attachments/assets/99ccf32c-79ac-43ac-a87f-1441581fe73c" />
+
 Figure 6. Last page to follow on tutorial
 
 Create ROM instantiation & logic
@@ -50,6 +54,9 @@ q' = this is your visual output. It is connected to the image itself you are try
 Create ROM Instantiation Logic
 Note: Figure 8 is the logic within vga_driver_memory.v for sprite 2 after the ROM instantiation has been set. Screenshot 2025-12-15 153339
 
+<img width="917" height="433" alt="Screenshot 2026-01-27 150507" src="https://github.com/user-attachments/assets/c3eba3a1-93b5-4fdc-a122-de7fc1e1e526" />
+
+
 Figure 8. Sprite 2 ROM Instantiation Logic
 
 Note: Important lines to mention/ make a note of...
@@ -60,14 +67,20 @@ Line 266... transparency check is subject to change / dependent on .png /.mif's 
 Line 270... this is a sequential always block that accounts for the time delay that happens when checking to see the placement of sprite's pixels and reading the ROM. Since the ROM reading takes 1 clock cycle, the delayed variable stores the within_sprite2 signal and aligns it to the 'pixel presence' information within the actual color data that emerges from the ROM one cycle later. * Acknowledgement goes to Nat Wagner for bringing up this logic discrepancy
 Note: While this logic remains extremely similar to all objects present in the display (i.e. sprites, still obstacles, moving obstacles, etc.), the logic changes slightly when accounting for larger that 1 grid block (40 x 40 px) images.
 
-Screenshot 2025-12-15 155324
+<img width="1989" height="628" alt="Screenshot 2025-12-15 153339" src="https://github.com/user-attachments/assets/f96de6ce-85b3-46d1-b633-5f1a25f944a5" />
+
+
 Figure 9. ROM Instantiation Logic Changes for Multiblock Object
 
 Apply ROM Instantiation Logic to Game Display Always Block Now that the logic has been created surrounding the object's pixels, it is time to incorporate these changes within the game display always block. Based on your previously established logic, not a lot changes except for what you assign vga_color to be.
 REMEMBER: placement matters!! So if you are testing Sprite 2 before Sprite 1, place Sprite 2 as the initial if statement and sprite 1 as the secondary.
-Screenshot 2025-12-15 155959
+
+<img width="1027" height="446" alt="Screenshot 2026-01-27 150528" src="https://github.com/user-attachments/assets/7b9e6cf7-7298-49f8-a73e-12c4b4d98bf2" />
+
 Figure 10. New ROM game display always block
 
-You have now successfully used IP Core / ROM Instantiations for game display!! 20251210_002914
+You have now successfully used IP Core / ROM Instantiations for game display!! 
+
+<img width="1073" height="968" alt="Screenshot 2026-01-27 150534" src="https://github.com/user-attachments/assets/cc6f9de5-f454-4b13-b960-c81d0c17a2a0" />
 
 Figure 11. Successful Sprite 2 visual display after following steps
