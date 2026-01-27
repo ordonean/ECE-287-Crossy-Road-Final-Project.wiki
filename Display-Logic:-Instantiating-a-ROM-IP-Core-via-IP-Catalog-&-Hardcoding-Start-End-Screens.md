@@ -1,4 +1,8 @@
-When dealing with the Display Logic, there were two different ways this was addressed by our team:
+When dealing with the Display Logic, there were two different methods used by our team:
+1. ROM Instantiations for images 
+2. Hardcoding Start and End Screens 
+
+#ROM Instantiations
 
 Once the full logic was implemented throughout the project, the game display looked like Figure 2, a simple solid color for where said sprite or object logic was currently present in. This is the easiest way to visualize the game logic that is being implemented without adding additional levels of unnecessary concern in the moment. AKA - think of figure 2 as step 1 for having a proper game display.
 
