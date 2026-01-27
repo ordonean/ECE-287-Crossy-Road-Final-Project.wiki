@@ -121,7 +121,7 @@ For our project, this looks as shown in Figure 12.
 
 <img width="1042" height="435" alt="Screenshot 2026-01-27 155231" src="https://github.com/user-attachments/assets/116307bb-dfd3-454a-a9be-78aec301d33a" />
 
-Figure 12. 
+Figure 12. Including background colors for start/end screens on display logic always block
 
 After one has confirmed that the color is shown, you move on to planning out your letter measurements. For example, ours was as such: 
 
