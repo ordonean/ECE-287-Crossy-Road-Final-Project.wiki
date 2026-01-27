@@ -48,7 +48,7 @@ Figure 5. Last page to follow on tutorial
 Create ROM instantiation & logic
 Note: Create your instantiation as you have done for any other file up to this point. However, to know what inputs/outputs you have, refer to your .vhd file created in your main project folder as a result to following the tutorial in step 6. Open file and scroll down to the "ENTITY [name of file] IS" portion of the text to see what must be instantiated.
 
-Screenshot 2025-12-15 145903
+<img width="917" height="433" alt="Screenshot 2026-01-27 150507" src="https://github.com/user-attachments/assets/c3eba3a1-93b5-4fdc-a122-de7fc1e1e526" />
 Figure 6. inputs / outputs in .vhd file
 
 Note: The following is a breakdown of what all the inputs / outputs mean...
@@ -66,8 +66,7 @@ Note: The following is a breakdown of what all the inputs / outputs mean...
 Create ROM Instantiation Logic
 Note: Figure 7 is the logic within vga_driver_memory.v for sprite 2 after the ROM instantiation has been set. Screenshot 2025-12-15 153339
 
-<img width="917" height="433" alt="Screenshot 2026-01-27 150507" src="https://github.com/user-attachments/assets/c3eba3a1-93b5-4fdc-a122-de7fc1e1e526" />
-
+<img width="1989" height="628" alt="Screenshot 2025-12-15 153339" src="https://github.com/user-attachments/assets/f96de6ce-85b3-46d1-b633-5f1a25f944a5" />
 
 Figure 7. Sprite 2 ROM Instantiation Logic
 
@@ -83,8 +82,8 @@ Line 270... this is a sequential always block that accounts for the time delay t
 
 Note: While this logic remains extremely similar to all objects present in the display (i.e. sprites, still obstacles, moving obstacles, etc.), the logic changes slightly when accounting for larger that 1 grid block (40 x 40 px) images.
 
-<img width="1989" height="628" alt="Screenshot 2025-12-15 153339" src="https://github.com/user-attachments/assets/f96de6ce-85b3-46d1-b633-5f1a25f944a5" />
 
+<img width="2307" height="747" alt="Screenshot 2025-12-15 145710" src="https://github.com/user-attachments/assets/feac0909-f1fe-4fa8-ac92-1f88699f745f" />
 
 Figure 8. ROM Instantiation Logic Changes for Multiblock Object
 
