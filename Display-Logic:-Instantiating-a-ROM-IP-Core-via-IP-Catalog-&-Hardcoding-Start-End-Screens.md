@@ -92,3 +92,10 @@ Figure 11. Successful Sprite 2 visual display after following steps
 
 
 ## Hardcoding Start & End Screens
+
+Due to a lot of the memory going to the ROM instantiations done for the visuals of the frogger game, the start and end screen that showcase the start and end states of the Finite State Machine were 'hardcoded'. AKA - coordinates placed within Quartus to allow the letters of the words to be displayed. 
+
+![20251212_150334](https://github.com/user-attachments/assets/2132791a-721b-4b4c-abf4-821b4f96622f)
+
+
+Figure 12. End Screen State "You Have Successfully Finished the Final Project!"
