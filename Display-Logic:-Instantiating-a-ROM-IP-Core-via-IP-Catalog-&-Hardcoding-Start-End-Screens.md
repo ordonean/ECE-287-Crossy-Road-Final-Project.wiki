@@ -126,6 +126,17 @@ After these general placements were determined the next steps were taken:
 * Using the xPixel_internal and yPixel_internal variables to display each letter's inner ranges
 
 
+In the following example we will use the letter "O". 
+
+![ECE287_measuringO](https://github.com/user-attachments/assets/5a49c391-f34c-4f2a-9e4f-d37e4944e263)
+
+In the figure above, you can see the coordinate measurements of the letter. It has an equal thickness of 12 pixels for the vertical lines and an equal thickness of 10 pixels for the horizontal bars at the top and bottom edge. 
+
+Given their initial coordinates of y = 39 and x = 160,one is able to add 12 to 160 for 160 - 172, and 183 - 195. Equally, one adds 10 to 39 to get the range 39 - 49 and 69 - 79. These thickness measurements are the same throughout the other letters unless some differences must be made due to the letter's orientation. However, with these now coordinates, one is able to insert these as an if condition underneath the end screen background color. 
+
+These ranges are 'tied' together with an or, which at the very end of all letter coordinates being inserted, is then given its respective color. 
+
+
 
 
 
