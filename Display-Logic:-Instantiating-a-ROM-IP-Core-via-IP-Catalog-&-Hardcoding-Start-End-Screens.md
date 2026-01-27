@@ -24,14 +24,16 @@ Choose an Image to represent [sprite2] with online search.
 Save as a .png image
 Go to Claude by Anthropic and upload prompt "create a png to mif converter to upload mif files to quartus" (see Figure 3)
 
-Image Figure 3. Prompting Claude by Anthropic to create a mif converter
+<img width="1120" height="957" alt="Screenshot 2025-12-12 223800" src="https://github.com/user-attachments/assets/7cdc99a2-916d-409b-af70-4d85668e7e80" />
+
+Figure 3. Prompting Claude by Anthropic to create a mif converter
 Set paratemeters for creating mif file from converter & download
 
 Note: This means knowing how big (bit wise) your color output is. In this project, we used a 24 bit output, so 24-bit color depth was selected.
 
 Note: You must know your pixel range.... Ex: If Sprite is represented by 1 grid square at a time and each grid = 40 x 40 pixels, select correct choice. Else, change to applicable sizing
 
-<img width="1120" height="957" alt="Screenshot 2025-12-12 223800" src="https://github.com/user-attachments/assets/7cdc99a2-916d-409b-af70-4d85668e7e80" />
+<img width="1096" height="377" alt="Screenshot 2025-12-12 223929" src="https://github.com/user-attachments/assets/071b9f73-7719-4f1a-a45b-2647c0066108" />
 
 Figure 4. Selecting parameters within mif file converter
 
