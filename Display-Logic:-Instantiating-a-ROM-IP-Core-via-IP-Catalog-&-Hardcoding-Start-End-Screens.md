@@ -2,7 +2,7 @@ When dealing with the Display Logic, there were two different methods used by ou
 1. ROM Instantiations for images 
 2. Hardcoding Start and End Screens 
 
-#ROM Instantiations
+# ROM Instantiations
 
 Once the full logic was implemented throughout the project, the game display looked like Figure 2, a simple solid color for where said sprite or object logic was currently present in. This is the easiest way to visualize the game logic that is being implemented without adding additional levels of unnecessary concern in the moment. AKA - think of figure 2 as step 1 for having a proper game display.
 
@@ -88,3 +88,7 @@ You have now successfully used IP Core / ROM Instantiations for game display!!
 <img width="1073" height="968" alt="Screenshot 2026-01-27 150534" src="https://github.com/user-attachments/assets/cc6f9de5-f454-4b13-b960-c81d0c17a2a0" />
 
 Figure 11. Successful Sprite 2 visual display after following steps
+
+
+
+## Hardcoding Start & End Screens
