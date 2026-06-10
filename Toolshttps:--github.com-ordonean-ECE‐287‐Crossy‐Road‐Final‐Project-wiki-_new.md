@@ -1,4 +1,4 @@
-                                      References:
+# References:
 
 VGA timing structure and base skeleton were adapted from course materials provided by Dr. Jamieson. The following modules are modified from Dr. Jamieson's starter VGA Verilog code: vga_driver.v and vga_driver_memory.v
 
