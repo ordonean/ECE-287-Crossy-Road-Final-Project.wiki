@@ -63,7 +63,7 @@ Then go to:
 
 Open the project file:
 
-[ADD PROJECT FILE NAME HERE].qpf
+[Name].qpf
 
 If the project opens correctly, Quartus should show the project files on the left side.
 
@@ -213,7 +213,7 @@ The .sof file is usually found in the output folder after compiling.
 
 Example:
 
-output_files/[ADD SOF FILE NAME HERE].sof
+output_files/[Name].sof
 
 Check the Program / Configure box.
 
