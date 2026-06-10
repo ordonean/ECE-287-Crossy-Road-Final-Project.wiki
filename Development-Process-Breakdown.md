@@ -124,6 +124,61 @@ The PS/2 keyboard was one of the more time consuming parts of the project. The k
 
 The PS/2 controller reads the raw data coming from the keyboard. The keyboard decoder checks the scan code and decides which movement signal should turn on.
 
+
+
+
+
+## What each part does
+                                                                    PS/2 Keyboard
+
+The keyboard sends two main signals to the FPGA:
+* PS2_CLK
+* PS2_DAT
+
+The keyboard has its own clock, so the FPGA has to read the data at the correct time. This is why the PS/2 part needed more debugging than normal switches or buttons.
+
+                                                                ps2_controller.v
+
+The ps2_controller.v module reads the raw data coming from the keyboard.
+
+This module takes in:
+* PS2_CLK
+* PS2_DAT
+
+Then it outputs:
+* scan_code
+* scan_ready
+
+The scan_code is the value that represents which key was pressed. For example, W is 1D.
+
+The scan_ready signal tells the rest of the project that a new scan code is ready to be used. This is helpful because we do not want the movement logic to read old or incomplete keyboard data.
+
+                                                                 keyboard_decoder.v
+
+The keyboard_decoder.v module checks the scan code and turns it into movement signals.
+
+For example:
+* 1D turns on move_up
+* 1B turns on move_down
+* 1C turns on move_left
+* 23 turns on move_right
+
+These movement signals are sent to the top module.
+
+                                                                    crossy_road.v
+
+The crossy_road.v file is the top module. This is where the keyboard movement signals connect with the player movement logic.
+
+The top module uses signals like:
+* move_up
+* move_down
+* move_left
+* move_right
+
+Then the player position is updated based on which movement signal is active.
+
+
+## Keyboard controls
 The keyboard movement uses WASD and arrow keys. Please view the image below.
 
 <img width="380" height="233" alt="image" src="https://github.com/user-attachments/assets/fbe3c19c-283f-4cf7-8bcb-a082698de6de" />
