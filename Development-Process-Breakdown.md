@@ -111,7 +111,7 @@ enter explanation here
 # Collision Detection & Live Counts 
 Collision detection checks if a player is in the same grid location or range as an obstacle. For still obstacles, the logic checks if the next player position is blocked. If it is blocked, the player should not move into that space. For moving obstacles, the logic checks if the player is currently in the path of the car or train. If the player gets hit, then the player loses a life / heart and gets moved back.
 
-Basic collision idea:
+Sample code idea:
 
 assign hit_by_car =
     (player_y == car_row) &&
