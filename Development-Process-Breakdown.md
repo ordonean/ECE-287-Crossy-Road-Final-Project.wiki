@@ -109,6 +109,80 @@ enter explanation here
 
 
 # Collision Detection & Live Counts 
-collision detection is also found withing top module crossy_road.v and live counts also here... p1/p2 _alive is condition set in vga_driver_memory.v to 
+Collision detection checks if a player is in the same grid location or range as an obstacle. For still obstacles, the logic checks if the next player position is blocked. If it is blocked, the player should not move into that space. For moving obstacles, the logic checks if the player is currently in the path of the car or train. If the player gets hit, then the player loses a life / heart and gets moved back.
+
+Basic collision idea:
+
+assign hit_by_car =
+    (player_y == car_row) &&
+    (player_x >= car_head_x) &&
+    (player_x <= car_head_x + CAR_LENGTH);
+
+This means the player is hit if they are on the same row as the car and their x position is within the car's range.
 
 
+# PS/2 Keyboard and Input System
+The PS/2 keyboard was one of the more time consuming parts of the project. The keyboard sends scan codes to the FPGA. Then the project has to read those scan codes and turn them into movement signals.
+
+<img width="1108" height="248" alt="image" src="https://github.com/user-attachments/assets/63a896a0-88b8-4157-a121-df780bb2030c" />
+
+The PS/2 controller reads the raw data coming from the keyboard. The keyboard decoder checks the scan code and decides which movement signal should turn on.
+
+The keyboard movement uses WASD and arrow keys. Please view the image below.
+
+<img width="380" height="233" alt="image" src="https://github.com/user-attachments/assets/fbe3c19c-283f-4cf7-8bcb-a082698de6de" />
+
+Sample code:
+
+always_comb begin
+    move_up    = 1'b0;
+    move_down  = 1'b0;
+    move_left  = 1'b0;
+    move_right = 1'b0;
+
+    if (scan_ready) begin
+        case (scan_code)
+            8'h1D: move_up    = 1'b1; // W
+            8'h1B: move_down  = 1'b1; // S
+            8'h1C: move_left  = 1'b1; // A
+            8'h23: move_right = 1'b1; // D
+            8'h75: move_up    = 1'b1; // Up arrow
+            8'h72: move_down  = 1'b1; // Down arrow
+            8'h66: move_left  = 1'b1; // Left arrow
+            8'h74: move_right = 1'b1; // Right arrow
+        endcase
+    end
+end
+
+The keyboard implementation is functional, but not perfect. There were still some issues with key press / release behavior and holding a key down. This was one of the parts that needed the most debugging.
+
+# Debugging Process
+A lot of the project was debugging. Some parts worked after being connected, but other parts needed a lot of testing before they worked correctly.
+
+Some debugging tools we used:
+* LEDR lights to check signals
+* HEX displays to show keyboard scan codes
+* VGA screen output to check if the display was drawing correctly
+* Quartus Assignment Editor for pin assignments
+* QSF file edits for fixing pin assignments
+* Screenshots of failed and working stages
+
+One major issue was the VGA clock timing. The VGA monitor needed the correct 25 MHz pixel clock. At one point, the clock was divided twice, so the monitor was getting the wrong timing. After fixing the clock path, the VGA display started working correctly.
+
+The PS/2 keyboard was also debugged using HEX displays. This helped confirm that the keyboard was sending the correct scan codes before using those signals for movement.
+
+# Final Visual / Product
+The final version of the project shows the game on a VGA monitor. The screen includes the players, background, obstacles, and different game states.
+
+The game includes:
+* Start state
+* Play state
+* Player movement
+* Obstacles
+* Collision / life system
+* End or final screen
+* Theme images / sprites
+
+The graphics use small images and colors to make the game look more like a real frogger / crossy road style game. Some of the sprites and theme images are stored using ROM and .mif files, then displayed through the VGA logic.
+
+The final product is not perfect, but it shows the main goal of the project. The players can move, obstacles are displayed, collision is checked, and the game is shown through VGA using the DE1-SoC board.
