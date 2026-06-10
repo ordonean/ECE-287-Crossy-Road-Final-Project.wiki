@@ -126,8 +126,6 @@ The PS/2 controller reads the raw data coming from the keyboard. The keyboard de
 
 
 
-
-
 ## What each part does
                                                                     PS/2 Keyboard
 
@@ -185,25 +183,8 @@ The keyboard movement uses WASD and arrow keys. Please view the image below.
 
 Sample code:
 
-always_comb begin
-    move_up    = 1'b0;
-    move_down  = 1'b0;
-    move_left  = 1'b0;
-    move_right = 1'b0;
+<img width="758" height="679" alt="image" src="https://github.com/user-attachments/assets/8ca08e58-3f3c-42b0-ba2d-412c2a119890" />
 
-    if (scan_ready) begin
-        case (scan_code)
-            8'h1D: move_up    = 1'b1; // W
-            8'h1B: move_down  = 1'b1; // S
-            8'h1C: move_left  = 1'b1; // A
-            8'h23: move_right = 1'b1; // D
-            8'h75: move_up    = 1'b1; // Up arrow
-            8'h72: move_down  = 1'b1; // Down arrow
-            8'h66: move_left  = 1'b1; // Left arrow
-            8'h74: move_right = 1'b1; // Right arrow
-        endcase
-    end
-end
 
 The keyboard implementation is functional, but not perfect. There were still some issues with key press / release behavior and holding a key down. This was one of the parts that needed the most debugging.
 
