@@ -112,11 +112,7 @@ enter explanation here
 Collision detection checks if a player is in the same grid location or range as an obstacle. For still obstacles, the logic checks if the next player position is blocked. If it is blocked, the player should not move into that space. For moving obstacles, the logic checks if the player is currently in the path of the car or train. If the player gets hit, then the player loses a life / heart and gets moved back.
 
 Sample code idea:
-
-assign hit_by_car =
-    (player_y == car_row) &&
-    (player_x >= car_head_x) &&
-    (player_x <= car_head_x + CAR_LENGTH);
+<img width="569" height="195" alt="image" src="https://github.com/user-attachments/assets/1221e395-eb56-4462-aabc-1ab3c2e74cf8" />
 
 This means the player is hit if they are on the same row as the car and their x position is within the car's range.
 
